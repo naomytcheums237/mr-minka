@@ -1,0 +1,627 @@
+/* Styles spécifiques pour la page cérémonie */
+
+/* Variables */
+:root {
+    --color-gold: #C5A572;
+    --color-earth: #5C4033;
+    --color-cream: #F5F0E6;
+    --color-ivory: #FFFEF7;
+    --color-white: #FFFFFF;
+    --color-black: #1A1A1A;
+    --color-light-earth: #8B7355;
+    --color-text: #333333;
+    --color-text-light: #666666;
+    --font-serif: 'Cormorant Garamond', serif;
+    --font-sans: 'Montserrat', sans-serif;
+}
+
+/* Héro Section */
+.ceremonie-hero {
+    position: relative;
+    height: 70vh;
+    background: linear-gradient(rgba(92, 64, 51, 0.8), rgba(92, 64, 51, 0.9)),
+                url('assets/images/ceremonie/hero-bg.jpg') center/cover no-repeat;
+    margin-top: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--color-white);
+}
+
+.ceremonie-hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 2rem;
+    max-width: 800px;
+}
+
+.ceremonie-hero-title {
+    font-family: var(--font-serif);
+    font-size: 4rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--color-white);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.ceremonie-hero-subtitle {
+    font-size: 1.5rem;
+    font-style: italic;
+    color: var(--color-gold);
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.hero-scroll-indicator {
+    margin-top: 2rem;
+    animation: bounce 2s infinite;
+}
+
+.hero-scroll-indicator i {
+    font-size: 2rem;
+    color: var(--color-gold);
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-10px);}
+    60% {transform: translateY(-5px);}
+}
+
+/* Section Header */
+.section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-title {
+    font-family: var(--font-serif);
+    font-size: 2.8rem;
+    color: var(--color-earth);
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.title-decoration {
+    width: 100px;
+    height: 3px;
+    background-color: var(--color-gold);
+    margin: 0 auto 1.5rem;
+}
+
+.section-subtitle {
+    font-size: 1.2rem;
+    color: var(--color-text-light);
+    font-style: italic;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Section Détails */
+.ceremonie-details {
+    background-color: var(--color-cream);
+    padding: 5rem 0;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.detail-card {
+    background-color: var(--color-white);
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.detail-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.detail-icon {
+    background-color: var(--color-earth);
+    color: var(--color-white);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.detail-content h3 {
+    font-family: var(--font-serif);
+    font-size: 1.8rem;
+    color: var(--color-earth);
+    margin-bottom: 0.5rem;
+}
+
+.detail-info {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--color-text);
+    margin-bottom: 0.5rem;
+}
+
+.detail-subinfo {
+    font-size: 0.95rem;
+    color: var(--color-text-light);
+    margin-bottom: 0.25rem;
+}
+
+/* Section Programme */
+.ceremonie-programme {
+    background-color: var(--color-ivory);
+    padding: 5rem 0;
+}
+
+.programme-timeline {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.programme-timeline::before {
+    content: '';
+    position: absolute;
+    left: 30px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background-color: var(--color-light-earth);
+    opacity: 0.3;
+}
+
+.programme-item {
+    position: relative;
+    margin-bottom: 2.5rem;
+    padding-left: 5rem;
+}
+
+.programme-time {
+    position: absolute;
+    left: 0;
+    top: 0;
+    background-color: var(--color-earth);
+    color: var(--color-white);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-family: var(--font-sans);
+    font-weight: 500;
+    font-size: 0.9rem;
+    min-width: 120px;
+    text-align: center;
+}
+
+.programme-content {
+    background-color: var(--color-white);
+    padding: 1.5rem 2rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    border-left: 4px solid var(--color-gold);
+}
+
+.programme-content h3 {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    color: var(--color-earth);
+    margin-bottom: 0.8rem;
+}
+
+.programme-content p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--color-text);
+    margin-bottom: 0.5rem;
+}
+
+/* Section Traditions */
+.traditions-section {
+    background-color: var(--color-cream);
+    padding: 5rem 0;
+}
+
+.traditions-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.tradition-item {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.tradition-item.reverse {
+    flex-direction: row-reverse;
+}
+
+.tradition-image {
+    flex: 1;
+}
+
+.image-placeholder {
+    background-color: var(--color-earth);
+    color: var(--color-gold);
+    height: 250px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+}
+
+.tradition-text {
+    flex: 2;
+}
+
+.tradition-text h3 {
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    color: var(--color-earth);
+    margin-bottom: 1rem;
+}
+
+.tradition-text p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--color-text);
+    margin-bottom: 1rem;
+}
+
+/* Section Location */
+.location-section {
+    background-color: var(--color-ivory);
+    padding: 5rem 0;
+}
+
+.location-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.location-info h3 {
+    font-family: var(--font-serif);
+    font-size: 2.2rem;
+    color: var(--color-earth);
+    margin-bottom: 2rem;
+}
+
+.transport-options {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.transport-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+
+.transport-option i {
+    background-color: var(--color-earth);
+    color: var(--color-white);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.transport-option h4 {
+    font-family: var(--font-serif);
+    font-size: 1.4rem;
+    color: var(--color-earth);
+    margin-bottom: 0.5rem;
+}
+
+.transport-option p {
+    font-size: 1rem;
+    color: var(--color-text);
+    line-height: 1.6;
+    margin-bottom: 0.3rem;
+}
+
+.location-map {
+    height: 400px;
+}
+
+.map-placeholder {
+    background-color: var(--color-cream);
+    height: 100%;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed var(--color-light-earth);
+}
+
+.map-content {
+    text-align: center;
+    color: var(--color-earth);
+}
+
+.map-content i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--color-gold);
+}
+
+.map-content h4 {
+    font-family: var(--font-serif);
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.map-content p {
+    font-size: 1rem;
+    color: var(--color-text-light);
+    margin-bottom: 0.3rem;
+}
+
+/* Section Guests */
+.guests-section {
+    background-color: var(--color-cream);
+    padding: 5rem 0;
+}
+
+.guests-info {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.info-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+    background-color: var(--color-white);
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.info-item i {
+    background-color: var(--color-earth);
+    color: var(--color-white);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.info-item h4 {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    color: var(--color-earth);
+    margin-bottom: 0.5rem;
+}
+
+.info-item p {
+    font-size: 1rem;
+    color: var(--color-text);
+    line-height: 1.5;
+    margin-bottom: 0.3rem;
+}
+
+/* Section Final Message */
+.final-message {
+    background-color: var(--color-earth);
+    padding: 5rem 0;
+    color: var(--color-white);
+}
+
+.message-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.message-content h2 {
+    font-family: var(--font-serif);
+    font-size: 2.8rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-white);
+}
+
+.message-content p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    opacity: 0.9;
+}
+
+.traditional-blessing {
+    margin-top: 2rem;
+    padding: 2rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.blessing-text {
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    color: var(--color-gold);
+    margin-bottom: 0.5rem;
+    font-style: italic;
+}
+
+.blessing-translation {
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+/* =========================================== */
+/* RESPONSIVE DESIGN - TABLET (768px et plus) */
+/* =========================================== */
+@media (min-width: 768px) {
+    .details-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .ceremonie-hero-title {
+        font-size: 5rem;
+    }
+    
+    .ceremonie-hero-subtitle {
+        font-size: 1.8rem;
+    }
+    
+    .section-title {
+        font-size: 3.2rem;
+    }
+    
+    .programme-timeline::before {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .programme-item {
+        width: 50%;
+        padding-left: 0;
+    }
+    
+    .programme-item:nth-child(odd) {
+        margin-left: 0;
+        margin-right: auto;
+        padding-right: 4rem;
+        text-align: right;
+    }
+    
+    .programme-item:nth-child(even) {
+        margin-left: auto;
+        margin-right: 0;
+        padding-left: 4rem;
+        text-align: left;
+    }
+    
+    .programme-time {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .programme-item:nth-child(odd) .programme-time {
+        right: -150px;
+        left: auto;
+    }
+    
+    .programme-item:nth-child(even) .programme-time {
+        left: -150px;
+    }
+    
+    .location-content {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .guests-info {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* ============================================ */
+/* RESPONSIVE DESIGN - DESKTOP (1024px et plus) */
+/* ============================================ */
+@media (min-width: 1024px) {
+    .details-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .ceremonie-hero {
+        height: 80vh;
+    }
+    
+    .tradition-item {
+        gap: 5rem;
+    }
+    
+    .image-placeholder {
+        height: 300px;
+    }
+}
+
+/* ===================================== */
+/* RESPONSIVE DESIGN - TRÈS PETIT ÉCRAN */
+/* ===================================== */
+@media (max-width: 480px) {
+    .ceremonie-hero {
+        height: 60vh;
+        margin-top: 60px;
+    }
+    
+    .ceremonie-hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .ceremonie-hero-subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .section-title {
+        font-size: 2.2rem;
+    }
+    
+    .detail-card {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    
+    .tradition-item,
+    .tradition-item.reverse {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .transport-option {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    
+    .info-item {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    
+    .message-content h2 {
+        font-size: 2.2rem;
+    }
+    
+    .programme-content {
+        padding: 1.2rem;
+    }
+}
